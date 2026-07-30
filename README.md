@@ -49,3 +49,4 @@ $$\text{MVP Score} = (\text{Goals} \times 3.0) + (\text{Assists} \times 2.0) + (
 **Nathan Eppelman**
 * **Tableau Public:** [My Tableau Profile]https://public.tableau.com/app/profile/nathan.eppelman/vizzes
 * **LinkedIn:** [My LinkedIn Profile]https://www.linkedin.com/in/nathan-eppelman-729375353/
+feedback from Larry: 
